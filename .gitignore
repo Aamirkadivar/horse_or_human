@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+venv.bak/
+
+# ML/Data
+*.h5
+*.pkl
+*.pickle
+*.json
+*.yaml
+*.yml
+weights/
+checkpoints/
+models/
+!models/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Node (if needed)
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Compiled output
+*.exe
+*.dll
+*.so
+*.dylib
+*.test.js.map
+*.spec.js.map
+
+# Virtual environments
+.pyenv/
+.poetry/
+
+# Coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# PyTorch/TensorFlow
+*.pt
+*.pth
+*.ckpt
+*.pb
+saved_model/
